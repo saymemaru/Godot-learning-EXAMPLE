@@ -1,0 +1,5 @@
+F:\app\Godot_v4.2.2-stable_mono_win64\Godot_v4.2.2-stable_mono_win64\Godot_v4.2.2-stable_mono_win64.exe
+命令行参数
+--path . --verbose
+工作目录
+.
